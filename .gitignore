@@ -1,0 +1,29 @@
+# Backend
+expense-backend/target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+/.idea/
+/.gradle/
+/out/
+
+# Frontend
+expense-frontend/node_modules/
+expense-frontend/build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# OS / Misc
+.DS_Store
+Thumbs.db
